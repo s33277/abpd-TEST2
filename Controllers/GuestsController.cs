@@ -79,7 +79,7 @@ public class GuestsController : ControllerBase
         catch (Exception)
         {
             await transaction.RollbackAsync();
-            return StatusCode(500, "An error occurred while processing your request. Transaction rolled back.");
+            return StatusCode(500, "An error occurred while processing your request.");
         }
     }
 }
